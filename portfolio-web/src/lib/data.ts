@@ -14,7 +14,7 @@ export const profile = {
   shortRole: "Backend-focused Software Developer",
   location: "Da Nang, Vietnam",
   phone: "(+84) 398 669 212",
-  email: "lohungnguyen223@gmail.com",
+  email: "lehungnguyen223@gmail.com",
   address: "32 Ngo Gia Tu, Hai Chau Ward, Da Nang",
   githubLabel: "Hungg212",
   githubUrl: "https://github.com/Hungg212",

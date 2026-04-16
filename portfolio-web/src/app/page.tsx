@@ -103,13 +103,13 @@ export default function Home() {
 
                 <div className="relative">
                   <div className="flex items-center gap-4">
-                    <div className="relative h-20 w-20 overflow-hidden rounded-2xl border border-foreground/10 bg-background/60 shadow-sm">
+                    <div className="relative h-28 w-28 overflow-hidden rounded-3xl border border-foreground/10 bg-background/60 shadow-sm">
                       <Image
                         src="/profile-avatar.png"
                         alt={`${profile.name} portrait`}
                         fill
                         priority
-                        sizes="80px"
+                        sizes="112px"
                         className="object-cover"
                       />
                     </div>
@@ -173,9 +173,6 @@ export default function Home() {
                     </a>
                   </div>
 
-                  <p className="mt-4 text-xs leading-6 text-foreground/50">
-                    To change this image later, replace `public/profile-avatar.png`.
-                  </p>
                 </div>
               </div>
             </Reveal>
